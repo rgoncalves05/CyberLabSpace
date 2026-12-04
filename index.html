@@ -78,6 +78,7 @@ main{padding-bottom:11vh}#ov{padding-bottom:11vh}#app>#r{display:none}.rw{width:
 .cena .el{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}.cena .el.on{opacity:1;transform:none}.cena .fl .pk{display:none}.cena .fl.on .pk{display:inline}.cena .fl.on:not(.ativo){opacity:.55}.cena .ativo rect{filter:drop-shadow(0 0 7px #2bff9e)}.cena .tr{stroke-dasharray:10 7;animation:corre .9s linear infinite}@keyframes corre{to{stroke-dashoffset:-17}}
 .cena .leg{opacity:0}.cena .leg.on{opacity:1}.cena .onda{animation:onda 2s linear infinite}@keyframes onda{to{transform:translateX(-120px)}}.cena .pt{animation:brilha 2.4s infinite}@keyframes brilha{50%{opacity:.25}}
 #ov .expl{margin:.4em 1em;padding:.5em .9em;font-size:2.4vh;line-height:1.35;color:#f2fff9;background:#0a1a22;border-left:6px solid #2bff9e;border-radius:8px}
+.hero .olhos{transform-box:fill-box;transform-origin:center;animation:piscar 6s infinite}@keyframes piscar{0%,40%,44%,86%,89%,92%,95%,100%{transform:none;opacity:1}42%,87.5%,93.5%{transform:scaleY(.08);opacity:.15}}
 #snd{position:fixed;right:1vw;bottom:1vh;min-height:0;padding:.5em .8em;font-size:.7em;z-index:5}
 .alarm{animation:al .5s 2}@keyframes al{50%{background:#5a0a24}}
 @media(max-aspect-ratio:1/1){.hero,.split{grid-template-columns:1fr}.rw{width:80vw;margin:1em auto}}
@@ -209,7 +210,7 @@ function ocioso(){clearTimeout(t);t=setTimeout(()=>{idioma('pt');inicio()},app.q
 // ---- Arte original ----
 const svg=(d,c='')=>`<svg class="art ${c}" viewBox="0 0 200 200" fill="none" stroke="#2bff9e" stroke-width="4" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ART={
-hacker:'<path d="M30 185C30 140 55 128 62 112C45 55 70 18 100 18S155 55 138 112C145 128 170 140 170 185Z" fill="#07151a"/><path d="M68 74C72 45 128 45 132 74C134 105 116 126 100 126S66 105 68 74Z" fill="#000"/><path d="M77 79l17 6M123 79l-17 6" stroke="#ff2e6e" stroke-width="7"/><path d="M45 185l12-38h86l12 38Z" fill="#0d2b25"/><circle cx="100" cy="166" r="7"/>',
+hacker:'<path d="M30 185C30 140 55 128 62 112C45 55 70 18 100 18S155 55 138 112C145 128 170 140 170 185Z" fill="#07151a"/><path d="M68 74C72 45 128 45 132 74C134 105 116 126 100 126S66 105 68 74Z" fill="#000"/><path class="olhos" d="M77 79l17 6M123 79l-17 6" stroke="#ff2e6e" stroke-width="7"/><path d="M45 185l12-38h86l12 38Z" fill="#0d2b25"/><circle cx="100" cy="166" r="7"/>',
 lock:'<path d="M62 92V62a38 38 0 01 76 0v30" stroke="#00e5ff" stroke-width="12"/><rect x="42" y="90" width="116" height="90" rx="10" fill="#07151a"/><circle cx="100" cy="125" r="13" fill="#2bff9e"/><path d="M100 130v26" stroke-width="9"/><path d="M12 60h22M12 130h18M170 60h20M166 150h24" stroke="#ff2e6e"/>',
 bot:'<path d="M100 22v24"/><circle cx="100" cy="18" r="8" fill="#ff2e6e"/><rect x="40" y="46" width="120" height="96" rx="22" fill="#07151a"/><circle cx="74" cy="86" r="14" fill="#00e5ff"/><circle cx="126" cy="86" r="14" fill="#ff2e6e"/><path d="M72 118h56M86 118v10M100 118v10M114 118v10M20 80v30M180 80v30M70 142v34M130 142v34"/>',
 doc:'<path d="M45 20h75l35 35v125H45Z" fill="#07151a"/><path d="M120 20v35h35M65 75h60M65 98h70M65 121h40"/><circle cx="130" cy="140" r="32" fill="#030507" stroke="#00e5ff" stroke-width="8"/><path d="M152 164l30 26" stroke="#00e5ff" stroke-width="11"/><path d="M116 140l11 11 19-21" stroke="#ff2e6e"/>',
